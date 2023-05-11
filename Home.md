@@ -124,6 +124,7 @@ class Frame(wx.Frame):
         self.SetSize((1000, 500))
 
         self.chart = WxChart(panel, 1000, 500)
+
         df = pd.read_csv('ohlcv.csv')
         self.chart.set(df)
 
