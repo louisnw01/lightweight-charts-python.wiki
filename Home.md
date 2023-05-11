@@ -1,5 +1,11 @@
 # Welcome to the lightweight-charts-python Wiki!
 
+- [Chart](https://github.com/louisnw01/lightweight/wiki#chart)
+
+- [Line](https://github.com/louisnw01/lightweight/wiki#line)
+
+- [WxChart](https://github.com/louisnw01/lightweight/wiki#wxchart)
+
 ___
 
 ## Chart
