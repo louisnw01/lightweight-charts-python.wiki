@@ -1,10 +1,10 @@
 # Welcome to the lightweight-charts-python Wiki!
 
-- [Chart](https://github.com/louisnw01/lightweight/wiki#chart)
+- [Chart](https://github.com/louisnw01/lightweight-charts-python/wiki#chart)
 
-- [Line](https://github.com/louisnw01/lightweight/wiki#line)
+- [Line](https://github.com/louisnw01/lightweight-charts-python/wiki#line)
 
-- [WxChart](https://github.com/louisnw01/lightweight/wiki#wxchart)
+- [WxChart](https://github.com/louisnw01/lightweight-charts-python/wiki#wxchart)
 
 ___
 
@@ -47,7 +47,7 @@ The timeframe of the chart (1 min, 5 min, 1 day etc.) is calculated from the ini
 ~ Exits and destroys the chart and window.
 
 ### create_line
-~ Creates and returns a [Line](https://github.com/louisnw01/lightweight/wiki#line) object.
+~ Creates and returns a [Line](https://github.com/louisnw01/lightweight-charts-python/wiki#line) object.
 
 ### marker
 ~ Creates a new marker, and returns its UUID.
