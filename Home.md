@@ -124,20 +124,18 @@ It is built upon the `wx.html2.WebView` object and the instance of this object c
 class Frame(wx.Frame):
     def __init__(self):
         super().__init__(None)
+        self.SetSize(1000, 500)
+
         panel = wx.Panel(self)
         sizer = wx.BoxSizer(wx.VERTICAL)
         panel.SetSizer(sizer)
-        self.SetSize((1000, 500))
 
-        self.chart = WxChart(panel, 1000, 500)
-
-        df = pd.read_csv('ohlcv.csv')
-        self.chart.set(df)
+        self.chart = WxChart(panel)
 
         webview = self.chart.get_webview()
 
-        sizer.Add(webview, wx.EXPAND | wx.ALL)
-        self.Fit()
+        sizer.Add(webview, 1, wx.EXPAND | wx.ALL)
+        sizer.Layout()
         self.Show()
 ```
 
