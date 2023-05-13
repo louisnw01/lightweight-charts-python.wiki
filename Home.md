@@ -1,4 +1,4 @@
-# Welcome to the lightweight-charts-python Wiki!
+# Contents
 
 - [Chart](https://github.com/louisnw01/lightweight-charts-python/wiki#chart)
 
