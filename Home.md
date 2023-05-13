@@ -34,7 +34,7 @@ This should also be given as a Series object, and contain the columns:
 
 As before, the 'time' column can also be named 'date, and the 'volume' column can be omitted if volume is not enabled.
 
-The timeframe of the chart (1 min, 5 min, 1 day etc.) is calculated from the initial data given to the chart, so it is not necessary to provide this information or round the tick data, as the library handles this automatically.
+The provided ticks do not need to be rounded to an interval (1 min, 5 min etc.), as the library handles this automatically.
 
 
 ### show
