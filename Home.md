@@ -1,4 +1,4 @@
-# Contents
+## Contents
 
 - [Chart](https://github.com/louisnw01/lightweight-charts-python/wiki#chart)
 
