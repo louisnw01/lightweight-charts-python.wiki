@@ -8,10 +8,10 @@
 
 ___
 
-## Chart
+# Chart
 The main object used for the normal functionality of lightweight-charts-python.
 
-### set
+## set
 ~ Sets the initial data for the chart.
 
 The data must be given as a DataFrame, with the columns:
@@ -20,12 +20,12 @@ The data must be given as a DataFrame, with the columns:
 
 The 'time' column can also be named 'date', and the 'volume' column can be omitted if volume is not enabled.
 
-### update
+## update
 ~ Updates the chart data from a given bar.
 
 The bar should be one 'interval' away from the last bar, given as a Series object, and contain values with labels of the same name as the columns required for using `chart.set()`.
 
-### update_from_tick
+## update_from_tick
 ~ Updates the chart from a tick.
 
 This should also be given as a Series object, and contain the columns:
@@ -37,24 +37,24 @@ As before, the 'time' column can also be named 'date, and the 'volume' column ca
 The provided ticks do not need to be rounded to an interval (1 min, 5 min etc.), as the library handles this automatically.
 
 
-### show
+## show
 ~ Shows the chart window.
 
-### hide
+## hide
 ~ Hides the chart window, and can be later shown by calling `chart.show()`.
 
-### exit
+## exit
 ~ Exits and destroys the chart and window.
 
-### create_line
+## create_line
 ~ Creates and returns a [Line](https://github.com/louisnw01/lightweight-charts-python/wiki#line) object.
 
-### marker
+## marker
 ~ Creates a new marker, and returns its UUID.
 
 If the `time` parameter is left blank, the marker will be placed at the latest bar.
 
-### remove_marker
+## remove_marker
 ~ Removes the marker with the given UUID.
 
 Usage:
@@ -63,37 +63,37 @@ marker = chart.marker(text='hello_world')
 chart.remove_marker(marker)
 ```
 
-### horizontal_line
+## horizontal_line
 ~ Creates a horizontal line at the given price.
 
-### remove_horizontal_line
+## remove_horizontal_line
 ~ Removes a horizontal line at the given price.
 
-### config
+## config
 ~ Config options for the chart.
 
-### time_scale
+## time_scale
 ~ Options for the time scale of the chart.
 
-### layout
+## layout
 ~ Global layout options for the chart.
 
-### candle_style
+## candle_style
 ~  Candle styling for each of the candle's parts (border, wick).
 
-### volume_config
+## volume_config
 ~ Volume config options.
 
-### crosshair
+## crosshair
 ~ Crosshair formatting for its vertical and horizontal axes.
 
-### watermark
+## watermark
 ~ Adds a watermark to the chart.
 
-### legend
+## legend
 ~ Configures the legend of the chart.
 
-### subscribe_click
+## subscribe_click
 ~ Subscribes the given function to a chart 'click' event.
 
 The event returns a dictionary containing the bar object at the time clicked.
@@ -101,21 +101,21 @@ The event returns a dictionary containing the bar object at the time clicked.
 ___
 
 
-## Line
+# Line
 The Line object represents a 'line series' in Lightweight Charts and can be used to create indicators.
 
-### set
+## set
 ~ Sets the data for the line.
 
 This should be given as a DataFrame, with the columns: `time | price`
 
-### update
+## update
 ~ Updates the data for the line.
 
 This should be given as a Series object, with labels akin to the `line.set()` function.
 ___
 
-## WxChart
+# WxChart
 The WxChart object allows the use of charts within a `wx.Frame` object, and has similar functionality to the `Chart` object for manipulating data, configuring and styling.
 
 It is built upon the `wx.html2.WebView` object and the instance of this object can be accessed from the `get_webview()` function. For example:
