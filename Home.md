@@ -121,7 +121,13 @@ The WxChart object allows the use of charts within a `wx.Frame` object, and has 
 It is built upon the `wx.html2.WebView` object and the instance of this object can be accessed from the `get_webview()` function. For example:
 
 ```python
-class Frame(wx.Frame):
+import wx
+import pandas as pd
+
+from lightweight_charts.widgets import WxChart
+
+
+class MyFrame(wx.Frame):
     def __init__(self):
         super().__init__(None)
         self.SetSize(1000, 500)
@@ -138,5 +144,12 @@ class Frame(wx.Frame):
         sizer.Add(chart.get_webview(), 1, wx.EXPAND | wx.ALL)
         sizer.Layout()
         self.Show()
+
+
+if __name__ == '__main__':
+    app = wx.App()
+    frame = MyFrame()
+    app.MainLoop()
+
 ```
 
