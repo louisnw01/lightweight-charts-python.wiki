@@ -1,10 +1,10 @@
-## Contents
+# Contents
 
-- [Chart](https://github.com/louisnw01/lightweight-charts-python/wiki#chart)
+* [Chart](https://github.com/louisnw01/lightweight-charts-python/wiki#chart)
 
-- [Line](https://github.com/louisnw01/lightweight-charts-python/wiki#line)
+* [Line](https://github.com/louisnw01/lightweight-charts-python/wiki#line)
 
-- [WxChart](https://github.com/louisnw01/lightweight-charts-python/wiki#wxchart)
+* [WxChart](https://github.com/louisnw01/lightweight-charts-python/wiki#wxchart)
 
 ___
 
