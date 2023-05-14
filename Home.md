@@ -130,11 +130,12 @@ class Frame(wx.Frame):
         sizer = wx.BoxSizer(wx.VERTICAL)
         panel.SetSizer(sizer)
 
-        self.chart = WxChart(panel)
+        chart = WxChart(panel)
 
-        webview = self.chart.get_webview()
+        df = pd.read_csv('ohlcv.csv')
+        chart.set(df)
 
-        sizer.Add(webview, 1, wx.EXPAND | wx.ALL)
+        sizer.Add(chart.get_webview(), 1, wx.EXPAND | wx.ALL)
         sizer.Layout()
         self.Show()
 ```
