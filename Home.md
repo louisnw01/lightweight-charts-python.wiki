@@ -102,7 +102,7 @@ ___
 
 
 # Line
-The Line object represents a 'line series' in Lightweight Charts and can be used to create indicators.
+The `Line` object represents a 'line series' in Lightweight Charts and can be used to create indicators. It should only be accessed from the [create_line](https://github.com/louisnw01/lightweight-charts-python/wiki#create_line) method of `Chart`
 
 ## set
 ~ Sets the data for the line.
