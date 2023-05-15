@@ -37,5 +37,4 @@
 
 * [WxChart](#wxchart)
 * [QtChart](#qtchart)
-* [StreamlitChart](#streamlitchart)
 </details>
