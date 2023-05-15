@@ -1,6 +1,6 @@
 ## Navigation:
 
-<details>
+<details open>
 <summary><b>Chart</b></summary>
 
 * [set](#set)
@@ -25,14 +25,14 @@
 * [subscribe_click](#subscribe_click)
 </details>
 
-<details>
+<details open>
 <summary><b>Line</b></summary>
 
 * [set](#set-1)
 * [update](#update-1)
 </details>
 
-<details>
+<details open>
 <summary><b>Widgets</b></summary>
 
 * [WxChart](#wxchart)
