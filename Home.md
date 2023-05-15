@@ -6,6 +6,8 @@
 
 * [WxChart](https://github.com/louisnw01/lightweight-charts-python/wiki#wxchart)
 
+* [QtChart](https://github.com/louisnw01/lightweight-charts-python/wiki#qtchart)
+
 ___
 
 # Chart
@@ -151,5 +153,39 @@ if __name__ == '__main__':
     frame = MyFrame()
     app.MainLoop()
 
+```
+___
+
+# QtChart
+The QtChart object allows the use of charts within a `QMainWindow` object, and has similar functionality to the `Chart` object for manipulating data, configuring and styling.
+
+It is built upon the `QWebEngineView` object and the instance of this object can be accessed from the `get_webview()` function. For example:
+
+```python
+import pandas as pd
+from PyQt5.QtWidgets import QApplication, QMainWindow, QVBoxLayout, QWidget
+
+from lightweight_charts.widgets import QtChart
+
+app = QApplication([])
+window = QMainWindow()
+layout = QVBoxLayout()
+widget = QWidget()
+widget.setLayout(layout)
+
+window.resize(800, 500)
+layout.setContentsMargins(0, 0, 0, 0)
+
+chart = QtChart(widget)
+
+df = pd.read_csv('ohlcv.csv')
+chart.set(df)
+
+layout.addWidget(chart.get_webview())
+
+window.setCentralWidget(widget)
+window.show()
+
+app.exec_()
 ```
 
